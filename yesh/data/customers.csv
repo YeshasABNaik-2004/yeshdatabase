@@ -1,0 +1,21 @@
+customer_id,customer_name,customer_email,city,signup_date
+1,Alice Johnson,alice.johnson@example.com,New York,2024-01-15
+2,Brian Lee,brian.lee@example.com,San Francisco,2024-02-08
+3,Carla Mendes,carla.mendes@example.com,Austin,2024-03-12
+4,Deepak Sharma,deepak.sharma@example.com,Mumbai,2024-04-05
+5,Elena Petrova,elena.petrova@example.com,Chicago,2024-04-22
+6,Faisal Khan,faisal.khan@example.com,Dubai,2024-05-14
+7,Grace Kim,grace.kim@example.com,Seoul,2024-06-01
+8,Hector Ramirez,hector.ramirez@example.com,Mexico City,2024-06-19
+9,Isabella Rossi,isabella.rossi@example.com,Rome,2024-07-03
+10,James O'Connor,james.oconnor@example.com,Dublin,2024-07-21
+11,Katerina Novak,katerina.novak@example.com,Prague,2024-08-08
+12,Liam Walker,liam.walker@example.com,London,2024-08-26
+13,Mei Lin,mei.lin@example.com,Singapore,2024-09-09
+14,Noah Smith,noah.smith@example.com,Toronto,2024-09-27
+15,Olivia Brown,olivia.brown@example.com,Sydney,2024-10-10
+16,Priya Patel,priya.patel@example.com,Nairobi,2024-10-28
+17,Quentin Dupont,quentin.dupont@example.com,Paris,2024-11-11
+18,Riya Sen,riya.sen@example.com,Bengaluru,2024-11-29
+19,Samuel Green,samuel.green@example.com,Cape Town,2024-12-12
+20,Tara Wilson,tara.wilson@example.com,Seattle,2024-12-28

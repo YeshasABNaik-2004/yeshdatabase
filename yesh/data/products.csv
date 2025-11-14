@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price
+101,Wireless Mouse,Accessories,25
+102,Mechanical Keyboard,Accessories,85
+103,27" 4K Monitor,Displays,240
+104,USB-C Hub,Accessories,45
+105,Noise Cancelling Headphones,Audio,180
+106,HD Webcam,Accessories,70
+107,Adjustable Laptop Stand,Accessories,55
+108,Portable SSD 1TB,Storage,120
+109,Ergonomic Gaming Chair,Furniture,320
+110,Graphic Drawing Tablet,Creativity,210
+111,Smartwatch Pro,Wearables,199
+112,Fitness Tracker Band,Wearables,99
+113,External Hard Drive 2TB,Storage,110
+114,Bluetooth Speaker,Audio,95
+115,Smartphone Gimbal,Photography,130
+116,Professional Drone,Photography,480
+117,Action Camera,Photography,260
+118,Ring Light Kit,Accessories,60
+119,VR Headset,Gaming,350
+120,Studio Microphone,Audio,150
+121,Smart Home Hub,Smart Home,140
+122,Smart Thermostat,Smart Home,220
+123,Smart Doorbell,Smart Home,180
+124,WiFi 6 Router,Networking,130
+125,Dash Cam,Automotive,115
+126,Robot Vacuum,Home,400
+127,Desktop 3D Printer,Creativity,450
+128,E-reader,Electronics,110
+129,Android Tablet,Electronics,320
+130,Portable Projector,Electronics,280
